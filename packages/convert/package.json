@@ -50,9 +50,9 @@
 		"@tailwindcss/postcss": "4.1.1",
 		"@types/dom-webcodecs": "catalog:",
 		"eslint": "catalog:",
-		"postcss": "8.4.47",
+		"postcss": "8.5.10",
 		"tailwindcss": "4.1.10",
-		"vite": "5.4.21",
+		"vite": "6.4.2",
 		"vite-tsconfig-paths": "^4.2.1"
 	},
 	"engines": {
